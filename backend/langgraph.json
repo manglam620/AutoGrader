@@ -1,0 +1,11 @@
+{
+  "$schema": "https://langgra.ph/schema.json",
+  "python_version": "3.11",
+  "dependencies": ["."],
+  "graphs": {
+    "testgen": "./agents/testgen.py:graph",
+    "grader": "./agents/grader.py:graph"
+  },
+  "env": "../.env",
+  "image_distro": "wolfi"
+}
